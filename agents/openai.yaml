@@ -2,8 +2,6 @@ interface:
   display_name: Мастер промт
   short_description: Критический бриф и постановка поручений
   default_prompt: Используй $master-prompt и проведи со мной критический бриф поручения.
-  icon_small: assets/icon.svg
-  icon_large: assets/icon.svg
 policy:
   products:
   - chatgpt
