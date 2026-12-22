@@ -1,7 +1,7 @@
 interface:
   display_name: Мастер промт
-  short_description: Критический бриф и постановка поручений
-  default_prompt: Используй $master-prompt и проведи со мной критический бриф поручения.
+  short_description: Бриф, проверка поручений и аудит результатов
+  default_prompt: Используй $master-prompt. Определи по моей просьбе, нужен ли бриф, проверка поручения или аудит результата. Учитывай паузу и уже принятые решения.
 policy:
   products:
   - chatgpt
